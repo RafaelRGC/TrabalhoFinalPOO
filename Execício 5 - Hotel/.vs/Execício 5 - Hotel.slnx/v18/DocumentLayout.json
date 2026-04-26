@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\Lista Final POO\\Exec\u00EDcio 5 - Hotel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC940D0A-9CD2-AD9A-4D3D-BE73F762B9AD}|Exec\u00EDcio 5 - Hotel.csproj|c:\\users\\rafael-pc\\onedrive\\desktop\\lista final poo\\exec\u00EDcio 5 - hotel\\hospede.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC940D0A-9CD2-AD9A-4D3D-BE73F762B9AD}|Exec\u00EDcio 5 - Hotel.csproj|solutionrelative:hospede.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC940D0A-9CD2-AD9A-4D3D-BE73F762B9AD}|Exec\u00EDcio 5 - Hotel.csproj|c:\\users\\rafael-pc\\onedrive\\desktop\\lista final poo\\exec\u00EDcio 5 - hotel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC940D0A-9CD2-AD9A-4D3D-BE73F762B9AD}|Exec\u00EDcio 5 - Hotel.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Hospede.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\Lista Final POO\\Exec\u00EDcio 5 - Hotel\\Hospede.cs",
+              "RelativeDocumentMoniker": "Hospede.cs",
+              "ToolTip": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\Lista Final POO\\Exec\u00EDcio 5 - Hotel\\Hospede.cs",
+              "RelativeToolTip": "Hospede.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T19:45:39.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\Lista Final POO\\Exec\u00EDcio 5 - Hotel\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Rafael-PC\\OneDrive\\Desktop\\Lista Final POO\\Exec\u00EDcio 5 - Hotel\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T19:45:21.282Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
